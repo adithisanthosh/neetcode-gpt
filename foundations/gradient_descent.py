@@ -4,10 +4,8 @@ class Solution:
         x = init
 
         for _ in range(iterations):
-            # Derivative:         f'(x) = 2x
+            
             gradient = 2 * x
-            # Update rule:        x = x - learning_rate * f'(x)
             x = x - learning_rate * gradient
 
-        # Round final answer to 5 decimal places
         return round(x, 5)
